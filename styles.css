@@ -1,0 +1,98 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 16px;
+}
+
+.under-header {
+  display: flex;
+}
+
+.left-side-content {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  margin-top: 40px;
+  flex-shrink: 0;
+  padding: 16px;
+}
+
+.image-placeholder {
+  width: 500px;
+  padding: 60px;
+}
+
+img {
+  width: 80%;
+}
+
+.card-container {
+  display: flex;
+  padding: 20px;
+  justify-content: space-around;
+  
+}
+
+.card{
+  width: 400px;
+  background-color: white;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.quote-container {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  justify-content: center;
+  margin: 0 100px;
+}
+
+.quote {
+  font-size: 40px;
+}
+
+.credits {
+  align-self: flex-end;
+}
+
+.sign-up-container {
+  display: flex;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
